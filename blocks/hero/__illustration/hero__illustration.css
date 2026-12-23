@@ -1,0 +1,16 @@
+.hero__illustration {
+  width: 100%;
+  margin: 64px 0 0;
+}
+
+@media screen and (max-width: 1279px) {
+  .hero__illustration {
+    margin-top: 56px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .hero__illustration {
+    margin-top: 40px;
+  }
+}

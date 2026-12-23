@@ -1,0 +1,31 @@
+.hero__title {
+  max-width: 720px;
+  margin: 0;
+  font-size: 96px;
+  font-weight: 900;
+  line-height: 1.04;
+  text-align: center;
+}
+
+@media screen and (max-width: 1023px) {
+  .hero__title {
+    padding: 0 24px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .hero__title {
+    max-width: 480px;
+    font-size: 64px;
+    line-height: 1.08;
+  }
+}
+
+@media screen and (max-width: 424px) {
+  .hero__title {
+    max-width: 288px;
+    padding: 0 16px;
+    font-size: 40px;
+    line-height: 1.1;
+  }
+}

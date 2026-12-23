@@ -1,0 +1,26 @@
+.cover__subtitle {
+  position: relative;
+  z-index: 1;
+  max-width: 360px;
+  margin: 32px 0 0;
+  font-size: 18px;
+  line-height: 1.22;
+  text-align: center;
+}
+
+@media screen and (max-width: 767px) {
+  .cover__subtitle {
+    margin-top: 20px;
+    padding: 0 16px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 424px) {
+  .cover__subtitle {
+    max-width: 288px;
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.14;
+  }
+}
